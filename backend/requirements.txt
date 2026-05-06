@@ -1,0 +1,6 @@
+flask
+flask-cors
+playwright
+beautifulsoup4
+requests
+curl_cffi>=0.7.0
